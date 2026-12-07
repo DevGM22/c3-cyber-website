@@ -510,3 +510,6 @@ body{background:#f5f6f1}
 .founding-launch{margin-top:20px}
 .founding-prices strong{font-size:clamp(19px,2vw,29px);overflow-wrap:anywhere}
 @media(max-width:600px){.founding-prices strong{font-size:26px}}
+.agreement-page .information-section>h3,.agreement-page .information-section>ul{grid-column:2}.agreement-page .information-section>h3{font:700 17px/1.35 Manrope;margin:22px 0 10px;color:var(--ink)}.agreement-page .information-section>ul{color:var(--muted);font-size:15px;line-height:1.75;margin:0 0 16px;padding-left:20px}.agreement-page .information-section .eyebrow{grid-row:1/80}.agreement-page .information-section strong{color:var(--ink)}
+@media(max-width:900px){.agreement-page .information-section>h3,.agreement-page .information-section>ul{grid-column:1}.agreement-page .information-section .eyebrow{grid-row:auto}}
+.agreement-page .information-nav a{white-space:nowrap}
