@@ -25,12 +25,27 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=accessibility-and-footer-1">
+  <link rel="stylesheet" href="site-nav.css?v=3">
 </head>
 <body class="information-page">
-  <header class="information-header">
-    <a class="brand" href="index.html" aria-label="Return to C3 Cyber Operations home"><img class="brand-lockup" src="assets/c3-approved-lockup-transparent.png" alt="C3 Cyber Operations. Clarity. Capability. Confidence."></a>
-    <a class="button button-small" href="index.html">Return to website</a>
+  <header class="c3-header" id="top">
+    <button type="button" class="c3-menu-btn" aria-expanded="false" aria-controls="c3-panel" aria-label="Open menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="label">Menu</span></button>
+    <a class="c3-brand" href="index.html" aria-label="C3 Cyber Operations home"><img src="assets/c3-approved-lockup-transparent.png" alt="C3 Cyber Operations. Clarity. Capability. Confidence."></a>
+    <div class="c3-actions"><a class="c3-signin" href="https://portal.c3cyber.com.au">Sign in</a><a class="button button-small" href="https://portal.c3cyber.com.au/register">Start <span class="long">your </span>14 day trial</a></div>
   </header>
+  <div class="c3-backdrop" aria-hidden="true"></div>
+  <div class="c3-panel" id="c3-panel">
+    <nav aria-label="Primary navigation">
+      <details><summary>Platform <i aria-hidden="true">+</i></summary><div><a href="index.html#platform">Platform overview</a><a href="index.html#csmm">The C3 Cyber Security Maturity Model</a><a href="index.html#walkthrough">Explore the CSMM</a><a href="index.html#boards">For boards and executives</a></div></details>
+      <details><summary>Frameworks <i aria-hidden="true">+</i></summary><div><a href="asd-essentials.html">ASD Essentials</a><a href="soc-2.html">SOC 2</a><a href="nist-csf.html">NIST CSF</a><a href="index.html#frameworks">All frameworks</a></div></details>
+      <details><summary>Who it&#39;s for <i aria-hidden="true">+</i></summary><div><a href="industries.html">All industries</a><a href="industries.html#healthcare">Healthcare and community care</a><a href="industries.html#professional-services">Professional services</a><a href="industries.html#nonprofits">Not for profits and charities</a><a href="industries.html#startups">Startups and growing tech companies</a></div></details>
+      <details><summary>Resources <i aria-hidden="true">+</i></summary><div><a href="insights.html">Insights</a><a href="insights/what-is-cyber-security-maturity.html">What is cyber security maturity?</a><a href="index.html#faq">Frequently asked questions</a></div></details>
+      <a href="partners.html">Partners</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="https://portal.c3cyber.com.au">Sign in</a>
+      <a class="button c3-panel-cta" href="https://portal.c3cyber.com.au/register">Start your 14 day trial <span>→</span></a>
+    </nav>
+  </div>
   <main class="information-main">
     <div class="information-title"><p class="eyebrow">C3 Cyber Operations</p><h1>Privacy, terms<br><em>&amp; security.</em></h1><p>Plain language information about this website and how to contact us about privacy, terms of use or security.</p><span>Last updated 22 October 2026</span></div>
     <nav class="information-nav" aria-label="Information sections"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
@@ -62,5 +77,6 @@
     </section>
   </main>
   <footer class="site-footer"><div class="footer-identity"><a class="brand" href="index.html" aria-label="C3 Cyber Operations home"><img class="brand-lockup" src="assets/c3-approved-lockup-transparent.png" alt="C3 Cyber Operations. Clarity. Capability. Confidence."></a><p>C3 Cyber Operations · ABN 90 917 505 389</p></div><nav aria-label="Footer navigation"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="subscription-agreement.html">Subscription agreement</a><a href="#security">Security</a><a href="#contact">Contact</a><a href="https://portal.c3cyber.com.au">Portal</a></nav><p>© 2026 C3 Cyber Operations</p></footer>
+  <script src="site-nav.js?v=1" defer></script>
 </body>
 </html>
