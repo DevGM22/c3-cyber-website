@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prepare for ASD's Essentials guidance across enterprise IT, operational technology and cloud. Rate effectiveness, plan in ASD's priority order and track evidence and actions in the C3 platform.">
+  <title>ASD Essentials readiness for enterprise IT, OT and cloud | C3 Cyber Operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=framework-mockup-1">
+  <style>
+    .fw-hero{background:#061b1d;color:#fff;padding:90px max(6vw,calc((100vw - 1180px)/2)) 80px}
+    .fw-hero h1{font:600 clamp(44px,5.4vw,74px)/1.03 Manrope,sans-serif;letter-spacing:-.05em;margin:0;max-width:860px}
+    .fw-hero h1 em{font-family:var(--serif);font-weight:400;color:#48dc91}
+    .fw-hero p.lead{max-width:690px;color:#b7c7c1;font-size:18px;line-height:1.7;margin:26px 0 34px}
+    .fw-hero .eyebrow{color:#4be095}
+    .fw-actions{display:flex;gap:14px;flex-wrap:wrap}
+    .fw-main{max-width:1180px;margin:auto;padding:0 6vw 110px}
+    .fw-block{padding:80px 0;border-bottom:1px solid var(--line)}
+    .fw-block h2{font:600 clamp(30px,3.2vw,44px)/1.12 Manrope,sans-serif;letter-spacing:-.03em;margin:0 0 14px;max-width:760px}
+    .fw-block>p{color:var(--muted);font-size:16px;line-height:1.75;max-width:760px;margin:0 0 30px}
+    .fw-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .fw-card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px}
+    .fw-card span{font:700 12px Manrope;color:var(--green);letter-spacing:.12em}
+    .fw-card h3{font:700 20px/1.3 Manrope;margin:10px 0 8px}
+    .fw-card p{color:var(--muted);font-size:14.5px;line-height:1.65;margin:0}
+    .fw-card a{color:var(--green);font-weight:700;font-size:14px}
+    .fw-phases{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:18px}
+    .fw-phase{border-top:4px solid var(--green);background:#fff;padding:20px 22px;border-radius:0 0 6px 6px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .fw-phase b{font:800 13px Manrope;letter-spacing:.1em;color:var(--green)}
+    .fw-phase ul{margin:10px 0 0;padding-left:18px;color:var(--ink);line-height:1.8}
+    .fw-phase small{display:block;color:var(--muted);margin-top:8px;line-height:1.5}
+    .fw-capability{margin-top:18px;padding:16px 22px;background:#e5f4e4;border-radius:6px;color:var(--ink);font-size:15px}
+    .fw-steps{padding:0;margin:0;counter-reset:s;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .fw-steps li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px 24px 24px 70px;position:relative}
+    .fw-steps li:before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:22px;width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;font:800 15px/32px Manrope;text-align:center}
+    .fw-steps h3{font:700 18px/1.3 Manrope;margin:0 0 6px}
+    .fw-steps p{margin:0;color:var(--muted);line-height:1.65;font-size:14.5px}
+    .fw-ratings{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .fw-ratings i{font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;background:#f0efec}
+    .fw-ratings i.p{background:#f9eeda}.fw-ratings i.f{background:#e5f4e4}.fw-ratings i.n{background:#fbebeb}
+    .fw-limits{background:#fff;border:1px solid var(--line);border-left:4px solid #c9a227;border-radius:6px;padding:26px 30px}
+    .fw-limits ul{margin:0;padding-left:20px;color:var(--ink);line-height:1.85}
+    .fw-cta{margin-top:80px;background:#061b1d;color:#fff;border-radius:8px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+    .fw-cta h2{font:600 34px/1.15 Manrope;margin:0;letter-spacing:-.03em}
+    .fw-cta p{color:#b7c7c1;margin:10px 0 0}
+    .fw-source{font-size:13px;color:var(--muted);margin-top:22px}
+    .fw-source a{color:var(--green)}
+    @media(max-width:900px){.fw-cards,.fw-phases,.fw-steps{grid-template-columns:1fr}.fw-cta{padding:36px}}
+  </style>
+</head>
+<body class="information-page">
+  <header class="information-header">
+    <a class="brand" href="index.html" aria-label="Return to C3 Cyber Operations home"><img class="brand-lockup" src="assets/c3-approved-lockup-transparent.png" alt="C3 Cyber Operations — Clarity. Capability. Confidence."></a>
+    <a class="button button-small" href="index.html#frameworks">All frameworks</a>
+  </header>
+
+  <section class="fw-hero">
+    <p class="eyebrow">Framework readiness · ASD Essentials</p>
+    <h1>Prepare for ASD Essentials.<br><em>One domain at a time.</em></h1>
+    <p class="lead">ASD's Essentials series sets out security principles and actions for enterprise IT, operational technology and cloud. C3 gives your team one structured workspace to rate where you stand, plan the work in ASD's priority order, and keep evidence and owners in one place.</p>
+    <div class="fw-actions"><a class="button" href="https://portal.c3cyber.com.au/register">Start your 14 day trial <span>→</span></a><a class="button button-outline" href="mailto:hello@c3cyber.com.au?subject=ASD%20Essentials%20readiness">Talk to us</a></div>
+  </section>
+
+  <main class="fw-main">
+    <section class="fw-block">
+      <p class="eyebrow">What it covers</p>
+      <h2>Three chapters for three kinds of environment.</h2>
+      <p>ASD publishes a chapter for each type of environment. Each chapter sets out principles (the security outcomes), actions (what must be done) and domains (where the work applies). Work on the chapters that match how your organisation operates.</p>
+      <div class="fw-cards">
+        <article class="fw-card"><span>01</span><h3>Enterprise IT</h3><p>Corporate systems, identities, devices and the core technology services your people rely on.</p></article>
+        <article class="fw-card"><span>02</span><h3>Operational technology</h3><p>Industrial and control environments, with their own assets, safety needs and operating constraints.</p></article>
+        <article class="fw-card"><span>03</span><h3>Cloud</h3><p>Cloud platforms and services, and the security responsibilities you share with providers.</p></article>
+      </div>
+    </section>
+
+    <section class="fw-block">
+      <p class="eyebrow">ASD's priority order</p>
+      <h2>Start where attackers usually get in.</h2>
+      <p>For enterprise IT, ASD groups six technical domains into three phases, so the most common ways in are protected first. C3 lays out your plan in the same order. ASD notes the phases are a sequence for the work, not a rating.</p>
+      <div class="fw-phases">
+        <div class="fw-phase"><b>PHASE 1</b><ul><li>Boundary services</li><li>Identity services</li></ul><small>Common initial access paths</small></div>
+        <div class="fw-phase"><b>PHASE 2</b><ul><li>Critical processes and services</li><li>Privileged environments</li></ul><small>Limit privilege escalation</small></div>
+        <div class="fw-phase"><b>PHASE 3</b><ul><li>Business systems</li><li>User devices</li></ul><small>Once earlier protections are in place</small></div>
+      </div>
+      <div class="fw-capability"><b>Across every phase:</b> governance and culture, and visibility and response.</div>
+      <p class="fw-source">Source: ASD, <a href="https://www.cyber.gov.au/publication/essentials-for-enterprise-it">Essentials for enterprise IT</a>. The OT and cloud chapters set their own domains and order.</p>
+    </section>
+
+    <section class="fw-block">
+      <p class="eyebrow">How C3 helps</p>
+      <h2>From first look to a plan your board can follow.</h2>
+      <ol class="fw-steps">
+        <li><h3>Scope your environments</h3><p>Choose the chapters that apply (enterprise IT, OT, cloud) and the systems in scope.</p></li>
+        <li><h3>Rate effectiveness</h3><p>Record how effective each area is today, using the ratings in ASD's assessment process guide.</p><div class="fw-ratings"><i class="n">Not effective</i><i class="p">Partially effective</i><i class="f">Fully effective</i></div></li>
+        <li><h3>Plan in priority order</h3><p>Turn gaps into actions, grouped by ASD's phases, with owners and due dates.</p></li>
+        <li><h3>Track evidence and report</h3><p>Attach evidence, follow progress over time and share a clear report with executives and the board.</p></li>
+      </ol>
+    </section>
+
+    <section class="fw-block">
+      <p class="eyebrow">Good to know</p>
+      <h2>What C3 does, and what it doesn't.</h2>
+      <div class="fw-limits"><ul>
+        <li>C3 helps you prepare and track readiness. It does not certify compliance and is not endorsed by ASD.</li>
+        <li>Your ratings are your organisation's own self-assessment. An independent assessor may reach different conclusions.</li>
+        <li>ASD updates its guidance. Always check the current publications on cyber.gov.au.</li>
+        <li>ASD Essentials work sits alongside your overall cyber maturity in the C3 CSMM, so evidence and actions are reused, not repeated.</li>
+      </ul></div>
+    </section>
+
+    <div class="fw-cta"><div><h2>See where you stand in 14 days.</h2><p>Free trial. No card needed to start.</p></div><a class="button" href="https://portal.c3cyber.com.au/register">Start your 14 day trial <span>→</span></a></div>
+  </main>
+  <footer class="site-footer"><div class="footer-identity"><a class="brand" href="index.html" aria-label="C3 Cyber Operations home"><img class="brand-lockup" src="assets/c3-approved-lockup-transparent.png" alt="C3 Cyber Operations — Clarity. Capability. Confidence."></a><p>C3 Cyber Operations · ABN 90 917 505 389</p></div><nav aria-label="Footer navigation"><a href="information.html#privacy">Privacy</a><a href="information.html#terms">Terms</a><a href="subscription-agreement.html">Subscription agreement</a><a href="https://portal.c3cyber.com.au">Portal</a></nav><p>© 2026 C3 Cyber Operations</p></footer>
+</body>
+</html>
