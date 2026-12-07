@@ -514,3 +514,5 @@ body{background:#f5f6f1}
 @media(max-width:900px){.agreement-page .information-section>h3,.agreement-page .information-section>ul{grid-column:1}.agreement-page .information-section .eyebrow{grid-row:auto}}
 .agreement-page .information-nav a{white-space:nowrap}
 .framework-feature-copy>h3+p{color:#aebfba;line-height:1.65;font-size:14px;max-width:520px;margin:22px 0 0}.framework-feature-copy>a.text-link{margin-top:24px;color:#4be095;font-size:13px}.framework-grid article>a.text-link{margin-top:12px;font-size:12px;color:#4be095;align-self:flex-start}
+@media(min-width:1101px){.site-header{padding:0 max(3vw,calc((100vw - 1380px)/2))}.site-header nav{gap:clamp(16px,1.9vw,30px)}.site-header nav>a,.site-header .button-small{white-space:nowrap}}
+@media(min-width:1101px) and (max-width:1260px){.site-header nav>a{font-size:13px}.site-header>.brand{min-width:220px}.site-header .brand .brand-lockup{width:220px!important}}
