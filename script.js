@@ -80,12 +80,14 @@ billingButtons.forEach(button => button.addEventListener('click', () => showBill
 
 const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#nav');
+if (menu && nav) {
 menu.addEventListener('click', () => {
   const open = nav.classList.toggle('open');
   menu.setAttribute('aria-expanded', String(open));
   menu.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
 });
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); menu.setAttribute('aria-label', 'Open navigation menu'); }));
+}
 
 if (reduceMotion) {
   document.querySelectorAll('.reveal').forEach(element => element.classList.add('visible'));
