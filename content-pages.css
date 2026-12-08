@@ -60,3 +60,10 @@
 .article p,.article li{color:#34474d;font-size:17px;line-height:1.8}
 .article blockquote{margin:28px 0;padding:18px 24px;border-left:4px solid var(--green);background:#e5f4e4;color:var(--ink);font-size:17px;line-height:1.7}
 @media(max-width:900px){.fw-two,.fw-articles{grid-template-columns:1fr}.fw-industry{grid-template-columns:1fr}}
+.article .table-wrap{overflow-x:auto;margin:24px 0}
+.article table{width:100%;min-width:560px;border-collapse:collapse;font-size:15px;line-height:1.5;background:#fff;border:1px solid var(--line)}
+.article th,.article td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);color:#34474d}
+.article th{font-weight:700;color:var(--ink);background:#eef3f0}
+.article tr.highlight td{background:#e5f4e4}
+.article h2 a{color:inherit;text-decoration:none}
+.article h2 a:hover{text-decoration:underline}
