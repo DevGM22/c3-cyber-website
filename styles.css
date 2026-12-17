@@ -529,3 +529,5 @@ body{background:#f5f6f1}
 .question-grid .question-cta .button{align-self:flex-start}
 @media(max-width:1050px){.question-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.gap-questions h2 br{display:none}.question-grid{grid-template-columns:1fr;margin-top:40px}.question-grid article{padding:24px}.question-grid h3{font-size:19px}}
+.hero-trial{font-size:14px;color:#a9c2ba;margin:18px 0 0}.hero-trial a{color:#45d98a}
+.closing-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.closing .closing-trial{background:transparent;color:#fff!important;border:1px solid rgba(255,255,255,.7)}.closing .closing-trial:hover{background:#fff;color:var(--green)!important}
